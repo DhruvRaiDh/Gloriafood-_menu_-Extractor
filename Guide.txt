@@ -1,0 +1,132 @@
+FoodBooking Extractor Project Guide
+===================================
+
+Project purpose
+---------------
+This project runs a local browser GUI for extracting FoodBooking restaurant menu data.
+
+It can:
+- Fetch FoodBooking menu data from the API when possible.
+- Show a preview before export.
+- Export menu/category/summary data to Excel.
+- Save raw JSON/data.
+- Download item images.
+- Optionally download category images.
+- Sort images into category folders.
+- Use Selenium fallback only if API fetch fails and you enable it.
+
+
+Project files
+-------------
+foodbooking_gui.py
+    Localhost browser GUI and backend server.
+
+foodbooking_menu_to_excel.py
+    FoodBooking API discovery, menu flattening, Excel writer, and Selenium fallback.
+
+run_gui.bat
+    Double-click/run this on Windows to start the GUI.
+
+run_gui.ps1
+    PowerShell launcher for the GUI.
+
+stop_gui.ps1
+    Stops running FoodBooking GUI server processes.
+
+requirements-optional.txt
+    Optional packages for Selenium fallback only.
+
+tools/download_images_from_excel.py
+    Optional standalone tool for downloading images from an existing Excel file.
+
+
+Requirements
+------------
+Required:
+- Python 3.10 or newer.
+
+The main GUI does not require external Python packages.
+
+Optional, only for Selenium fallback:
+    pip install -r requirements-optional.txt
+
+
+How to run
+----------
+Method 1: Windows batch
+1. Open this folder:
+   FoodBooking_Extractor_Project
+2. Double-click:
+   run_gui.bat
+
+Method 2: PowerShell
+1. Open PowerShell in this folder.
+2. Run:
+   .\run_gui.ps1
+
+Method 3: Manual command
+1. Open a terminal in this folder.
+2. Run:
+   python foodbooking_gui.py --port 8765 --open
+
+The GUI opens at:
+    http://127.0.0.1:8765/
+
+
+How to use the GUI
+------------------
+1. Paste the FoodBooking restaurant URL.
+2. Keep language as "en" unless you need another FoodBooking language code.
+3. Set the output root folder.
+4. Click "Fetch preview".
+5. Check the preview tabs:
+   - Items
+   - Categories
+   - Summary
+   - Raw Fields
+6. Adjust export options:
+   - Save raw JSON/data
+   - Download item images
+   - Download category images
+   - Sort images by category
+7. Click "Export Excel + images".
+
+
+Output structure
+----------------
+By default, exports are created inside:
+    exports
+
+Example:
+    exports\FLOWER POWER PIZZA\
+        FLOWER POWER PIZZA.xlsx
+        raw_data.json
+        images\
+            PIZZA\
+            PASTA\
+            SOFT DRINKS\
+            image_download_manifest.csv
+
+
+FoodBooking API behavior
+------------------------
+The extractor tries to discover FoodBooking API details from the restaurant URL/page.
+When it finds company_uid and restaurant_uid, it uses:
+    /api/cart/init
+
+If API extraction fails, the Selenium fallback can scrape visible menu rows, but it is less complete.
+
+
+Stopping the GUI
+----------------
+PowerShell:
+    .\stop_gui.ps1
+
+Or close the terminal window if you started it manually.
+
+
+Notes
+-----
+- The price preview/export removes currency symbols and keeps plain numbers.
+- The Currency column and Currency summary row were removed.
+- Backup Script directory is not required for this project and was not touched.

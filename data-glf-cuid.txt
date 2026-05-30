@@ -1,0 +1,42 @@
+https://karishma.ro/	  ➡️https://www.foodbooking.com/ordering/restaurant/	menu?restaurant_uid=ff7fb3f0-08a2-4b84-8ca8-03ced0fe2f1e
+https://wingsxtremeiu.com/  ❌ ->  Could not discover FoodBooking restaurant_uid from the URL/page.   ✅partially done 
+http://mi-ramenbistro.it/ ➡️https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=80fa011f-05bd-4bac-9550-d3f64d61f57e
+http://eaglesdeli.com/    ➡️https://www.bwporder.com/ordering/restaurant/menu?restaurant_uid=2f494fe2-4497-478f-b952-40a7327c2b4c
+https://www.zaowang.be/   ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=b077d0ee-0d97-484d-9090-9c95f42cce62
+https://www.corleone-steinofenpizza.com/en/ ➡️ https://www.corleone-steinofenpizza.com/ordering/?restaurant_uid=e79242fd-7e66-4e34-8be5-5db079df7f00&return_url=https%3A%2F%2Fwww.corleone-steinofenpizza.com%2Fen%2Fmenu
+
+https://www.erkelenz-doener.de/ ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=84d11262-fa21-4c8a-923a-8bd508dd8d5d
+https://www.golfsweetwater.com/  ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=4d1ff812-ffeb-4a0e-8652-af858b5695d6 	
+http://namastekitchen.com/ ❌ ->  Could not discover Food Booking restaurant_uid from the URL/page.   ✅partially done
+https://osakaaz.com/ ➡️ https://www.xoomfood.com/ordering/restaurant/menu?restaurant_uid=ea6fb9ce-bf5d-4220-b46d-9a648d970f80
+https://zilakavehaz.hu/  ➡️  https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=e37fafaa-7942-40a5-90bc-62721ab550fa
+https://www.bay34th.com/ ➡️ https://www.mifoodordering.com/ordering/restaurant/menu?restaurant_uid=4c94307c-5303-459c-8130-6e90c5a22b32
+http://btslo.com/	➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=4a536db9-0c11-42ac-a750-e90f520ea5a5
+https://mannabistro.com/ ❌ ->  Could not discover Food Booking restaurant_uid from the URL/page.  ✅partially done
+https://mikesondavis.com/  ➡️ https://www.restaurantsignin.com/ordering/restaurant/menu?restaurant_uid=484cf254-8c9f-47f1-b558-0fc96e1e8b51
+https://monjinlau.com/  ➡️  https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=40f9274f-5efa-4b25-87b2-dc50ad756ecc
+https://wursthaus.net/  ❌ ->  Could not discover Food Booking restaurant_uid from the URL/page 
+https://zentorestaurant.com/index.html   ➡️ https://www.restaurantlogin.com/ordering/restaurant/menu?company_uid=b7f045ee-5a24-4e1c-8bf3-a27c4241399b&restaurant_uid=667d94db-8273-4c21-877f-34588b2e96b5&facebook=true
+
+https://www.nueseattle.com/   ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=22f41f46-2ad9-4e49-934d-82cf35f82c14
+https://www.tuktukthaicuisine.com/ ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=fa18f6d8-2441-44f0-887f-e90c31cd8979
+				   ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=a77855f8-5dea-490d-a8ec-4eefc5062690
+
+http://jessyspizza.ca/  ➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=ebf9249c-c962-4c1a-8ca3-b2e26fa5e168
+			➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=24637fe3-398e-46e6-91a3-8cac41672cfb
+			➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=c58d5b6a-4c08-48e2-b4cf-82d6d9af978d
+			➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=96a045c0-db03-4bf2-97df-1452001b99da
+
+http://shawarmaonwheels.ca/ ➡️  https://www.mlordering.ca/ordering/restaurant/menu?restaurant_uid=9175236c-9965-4f51-a13d-fbc744634839
+https://www.grizli-catering.com/  ➡️ https://www.grizli-catering.com/ordering/restaurant/menu?restaurant_uid=458de02f-4ef7-4a21-ba56-64a256db92a9
+https://www.sushitaku.com/  ➡️https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=254b6c1c-fb93-4edb-b360-2e42c68b0797
+https://onthegotakeout.com/	➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=19e01837-0754-4e2d-9d7d-4537054be408
+http://www.restaurantroberto.com/fr/	❌ ???
+https://neverlandtea.com/	➡️ https://www.ordermenu.ca/ordering/?restaurant_uid=1585cf87-69cd-4f6d-a6f5-ff16845750f7&return_url=https%3A%2F%2Fneverlandtea.com%2F%23
+https://vegetarianskarestauracia.sk/	➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=1499a770-99d2-4420-90ce-d4357d8b98d5
+https://www.legrill.dk/	➡️ https://www.foodbooking.com/ordering/?restaurant_uid=c30f31ca-f111-4b49-973c-55760d023691&return_url=https%3A%2F%2Fwww.legrill.dk%2F
+https://www.bas.hr/en/	➡️ https://www.bas.hr/ordering/restaurant/menu?restaurant_uid=2b6c8433-9be9-4afb-be66-98339bf8a6f9
+http://biryanibowlpa.com/	➡️ https://www.grub-pronto.com/ordering/?restaurant_uid=11b4d42b-621c-450c-be5d-54a9fed00351&return_url=http%3A%2F%2Fbiryanibowlpa.com%2F
+https://www.maithai.net.au/	➡️ https://www.maithai.net.au/ordering/?restaurant_uid=02d33fce-1823-4b1c-b6d2-a2cc9de6d5bf&return_url=https%3A%2F%2Fwww.maithai.net.au%2F
+http://wormholebar.com/	➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=8ae7e52c-0aab-4a66-9190-414d87953388
+https://sumosumosushi.com/	➡️ https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=8ae7e52c-0aab-4a66-9190-414d87953388

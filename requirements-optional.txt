@@ -1,0 +1,4 @@
+# The main GUI uses only Python standard library modules.
+# Install these only if you want to use the "Selenium fallback" checkbox.
+selenium
+webdriver-manager
